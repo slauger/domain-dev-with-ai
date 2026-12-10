@@ -8,7 +8,7 @@ Foliensätze zur Schulung, gebaut mit [Slidev](https://sli.dev/). Aufbau, Theme 
 
 ## Lokal starten
 
-Voraussetzung ist Node.js (LTS). `package.json` und `package-lock.json` liegen im Hauptordner des Repositorys.
+Voraussetzung ist Node.js (LTS). Die genaue Version steht in `mise.toml`; das Werkzeug mise installiert sie mit `mise install`. `package.json` und `package-lock.json` liegen im Hauptordner des Repositorys.
 
 ```bash
 npm ci
