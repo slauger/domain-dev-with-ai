@@ -29,9 +29,12 @@ jobs:
           ./scripts/lint.sh
 
       - name: Build website
+        env:
+          # renovate: datasource=docker depName=squidfunk/mkdocs-material
+          MKDOCS_VERSION: 9.8.2
         run: |
           docker run --rm -v "$PWD:/docs" -u "$(id -u):$(id -g)" \
-            squidfunk/mkdocs-material:9.8.2 build --strict --site-dir /docs/site
+            "squidfunk/mkdocs-material:${MKDOCS_VERSION}" build --strict --site-dir /docs/site
           cp llms.txt site/llms.txt
           cp docs/tutor/wissen.md site/wissen.md
 
