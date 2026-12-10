@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=squidfunk/mkdocs-material
-MKDOCS_VERSION ?= 9.6.22
+MKDOCS_VERSION ?= 9.8.2
 
 .PHONY: help docs docs-serve bundle check
 

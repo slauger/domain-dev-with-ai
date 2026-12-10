@@ -31,7 +31,7 @@ jobs:
       - name: Build website
         run: |
           docker run --rm -v "$PWD:/docs" -u "$(id -u):$(id -g)" \
-            squidfunk/mkdocs-material:9.6.22 build --strict --site-dir /docs/site
+            squidfunk/mkdocs-material:9.8.2 build --strict --site-dir /docs/site
           cp llms.txt site/llms.txt
           cp docs/tutor/wissen.md site/wissen.md
 
